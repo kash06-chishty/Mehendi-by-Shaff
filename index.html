@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Professional Mehndi Artist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav">
+            <h1 class="logo">Mehndi by Shaff</h1>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <!--<ul class="menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>-->
+            <ul class="menu">
+                <li><a href="#home" onclick="document.getElementById('menu-toggle').checked=false">Home</a></li>
+                <li><a href="#about" onclick="document.getElementById('menu-toggle').checked=false">About</a></li>
+                <li><a href="#services" onclick="document.getElementById('menu-toggle').checked=false">Services</a></li>
+                <li><a href="#gallery" onclick="document.getElementById('menu-toggle').checked=false">Gallery</a></li>
+                <li><a href="#contact" onclick="document.getElementById('menu-toggle').checked=false">Contact</a></li>
+            </ul>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Elegant Mehndi Designs</h2>
+            <p>Bridal • Arabic • Traditional • Party</p>
+            <a href="#contact" class="btn">Book Now</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="container about-content">
+            <img src="img/img.jpg" class="about-img">
+            <div>
+                <h2 class="section-title">About Me</h2>
+                <p>
+                    I am a professional Mehndi Artist specializing in bridal,
+                    Arabic and traditional mehndi designs. My goal is to make
+                    every bride and event look beautiful with detailed artwork.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="container">
+            <h1 class="section-title">My Services</h1><br/><br/>
+            <div class="service-box ">
+
+                <div class="service-card">
+                    <img src="img/K.jpg">
+                    <h3>Bridal Mehndi</h3>
+                    <p>Full hand bridal designs.</p>
+                </div>
+
+                <div class="service-card">
+                    <img src="img/L.jpg">
+                    <h3>Arabic Mehndi</h3>
+                    <p>Modern bold Arabic patterns.</p>
+                </div>
+
+                <div class="service-card">
+                    <img src="img/F.jpg">
+                    <h3>Traditional Mehndi</h3>
+                    <p>Classic Indian designs.</p>
+                </div>
+
+                <div class="service-card">
+                    <img src="img/I.jpg">
+                    <h3>Party Mehndi</h3>
+                    <p>Simple and stylish party looks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h1 class="section-title">Mehndi Gallery</h1>
+
+            <h3 class="gallery-title">Bridal Mehndi</h3>
+            <div class="gallery-grid">
+                <img src="img/h2.jpg">
+                <img src="img/bride.jpg">
+                <img src="img/leg.jpg">
+            </div><br/><br/>
+
+            <h3 class="gallery-title">Arabic Mehndi</h3>
+            <div class="gallery-grid">
+                <img src="img/kha1.jpg">
+                <img src="img/kha2.jpg">
+                <img src="img/kha.jpg">
+            </div><br/><br/>
+
+            <h3 class="gallery-title">Traditional Mehndi</h3>
+            <div class="gallery-grid">
+                <img src="img/B.jpg">
+                <img src="img/J.jpg">
+                <img src="img/D.jpg">
+            </div>
+        </div>
+    </section>
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <p>📞 +91 9269273564</p>
+            <p>📧 mehndiartist@gmail.com</p>
+            <p>📍 Available for weddings & events</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 Mehndi Artist | Designed by You</p>
+    </footer>
+    <script>
+        const navLinks = document.querySelectorAll('.nav-links a');
+        const menuToggle = document.getElementById('menu-toggle');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.checked = false;
+            });
+        });
+    </script>
+</body>
+</html>
